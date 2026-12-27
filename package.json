@@ -1,0 +1,15 @@
+{
+  "name": "vidyanta-auth-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local authentication service security practice lab",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --test-reporter=spec test/baseline.test.js test/security.test.js test/my-tests.test.js",
+    "test:security": "node --test --test-reporter=spec test/security.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^5.1.0" },
+  "license": "MIT"
+}
